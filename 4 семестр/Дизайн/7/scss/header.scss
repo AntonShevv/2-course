@@ -1,0 +1,337 @@
+/* HEADER */
+header {
+  padding: 10px 0 10px;
+  background-color: #E3EAF0;
+  border-bottom: 1px solid #b0b8c1;
+}
+
+.header-container {
+  width: 100%;
+  padding: 0 89px;
+  box-sizing: border-box;
+  max-width: 1800px;
+  margin: 0 auto;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.header-top .left {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.header-top .left a {
+  font-weight: 400;
+}
+
+.header-top .left .phone {
+  font-weight: 600;
+}
+
+.header-top .right {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.header-top .right button {
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+}
+
+.header-top .right button::before {
+  font-size: 18px;
+}
+
+.header-top .right .icon-search::before {
+  content: "🔍";
+  position: absolute;
+  top: 2px;
+  left: 4px;
+}
+
+.header-top .right .icon-user::before {
+  content: "👤";
+  position: absolute;
+  top: 2px;
+  left: 5px;
+}
+
+
+.header-top .right .cart-currency {
+  font-weight: 600;
+}
+
+.header-center {
+  text-align: center;
+  padding: 0 40px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 20px;
+  color: #1f2937;
+  margin-bottom: 12px;
+}
+
+.logo-icon {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #1f2937;
+  text-align: center;
+  line-height: 30px;
+  margin-right: 8px;
+  font-weight: 700;
+}
+
+.services-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  display: inline-flex;
+  gap: 40px;
+  font-weight: 600;
+}
+
+.services-nav ul li a {
+  color: #1f2937;
+  cursor: pointer;
+}
+
+
+
+
+.burger-menu {
+  display: none;
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  border: none;
+  position: relative;
+  cursor: pointer;
+}
+
+.burger-menu::before {
+  content: "☰";
+  font-size: 20px;
+  position: absolute;
+  top: 0;
+  left: 245px;
+}
+
+.mobile-menu {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.mobile-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu ul li {
+  margin: 15px 0;
+}
+
+.mobile-menu ul li a {
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.mobile-menu.show {
+  display: flex;
+}
+
+.close-menu {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 24px;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+
+@media (max-width: 720px) {
+
+  .header-top .left,
+  .header-top .right .icon-cart,
+  .header-top .right .cart-currency,
+  .services-nav {
+    display: none !important;
+  }
+
+  .burger-menu {
+    display: block;
+  }
+
+  .header-center {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+  }
+
+  .logo {
+    margin-bottom: 0;
+  }
+}
+
+/* Адаптивность */
+@media (max-width: 1600px) {
+
+  .header-container,
+  .main-container,
+  .footer-container {
+    padding: 0 60px;
+  }
+}
+
+@media (max-width: 1200px) {
+
+  .header-container,
+  .main-container,
+  .footer-container {
+    padding: 0 50px;
+  }
+}
+
+@media (max-width: 900px) {
+
+  .header-container,
+  .main-container,
+  .footer-container {
+    padding: 0 40px;
+  }
+
+  .content-wrapper {
+    flex-direction: column;
+  }
+
+  .footer-columns {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .header-container,
+  .main-container,
+  .footer-container {
+    padding: 0 30px;
+  }
+}
+
+@media (max-width: 400px) {
+
+  .header-container,
+  .main-container,
+  .footer-container {
+    padding: 0 20px;
+  }
+
+  .header-top,
+  .header-center {
+    padding: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .header-top .left,
+  .services-nav {
+    display: none !important;
+  }
+
+  /* Реструктуризация хедера для мобильной версии */
+  .header-container {
+    padding: 10px 20px;
+  }
+
+  .header-top {
+    display: none; /* Скрываем старый header-top */
+  }
+
+  .header-center {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    text-align: left;
+    width: 100%;
+  }
+
+  .logo {
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Стили для контейнера с иконками */
+  .mobile-icons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+  }
+
+  /* Стили для иконок (сохраняем ваши оригинальные стили) */
+  .mobile-icons .icon-search,
+  .mobile-icons .icon-user {
+    width: 24px;
+    height: 24px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+  }
+
+  .mobile-icons .icon-search::before {
+    content: "🔍";
+    position: absolute;
+    top: 2px;
+    left: 4px;
+    font-size: 18px;
+  }
+
+  .mobile-icons .icon-user::before {
+    content: "👤";
+    position: absolute;
+    top: 2px;
+    left: 5px;
+    font-size: 18px;
+  }
+
+  .burger-menu {
+    display: block;
+    margin-left: 10px;
+  }
+
+  .burger-menu::before {
+    left: 2px; /* Фиксируем позицию бургер-меню */
+  }
+}

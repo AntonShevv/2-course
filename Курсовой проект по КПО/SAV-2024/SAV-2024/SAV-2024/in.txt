@@ -1,0 +1,59 @@
+number func sum(number one,number two)
+{
+define number result;
+result = one + two;
+ret result;
+};
+number func compare(number one,number two)
+{
+define number result;
+result = one # two;
+ret result;
+};
+start
+{
+define char ch1;
+ch1 = `t`;
+out(ch1);
+define number num1;
+num1 = o111111111111111111111111111111111111111111;
+define number num2;
+num2 = compare(12,b1100);
+out(num2);
+define number result;
+result = num1 > num2;
+out(result);
+define number num3;
+num3 = no24;
+define number result2;
+result2 = (2 - sum(result,num2)) + (num2 - 2) - (5 + 10);
+out(result2);
+define string str1;
+str1 = 'str1';
+define string str2;
+str2 = 'str1';
+define string str3;
+str3 = getcurrentdate();
+out(str3);
+define number compar;
+compar = lexcompare(str1,str2);
+define string strf;
+strf = getcurrentdate();
+out(compar);
+when(num1 & num2)
+[
+out('num1 greatorequal than num2');
+]
+when(num1 | num2)
+[
+out('num1 lowerorequal than num2');
+]
+when(n1 # nb1)
+[
+out('n1 equal nb1');
+]
+when(b11 ! n11)
+[
+out('b11 notequal n11');
+]
+};

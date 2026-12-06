@@ -1,0 +1,74 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+.container h1 {
+  color: green;
+}
+.container button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: green;
+  color: white;
+  cursor: pointer;
+}
+.container .item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.container .item button {
+  padding: 10px;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+.container button:hover {
+  opacity: 0.8;
+}
+.container #taskInput {
+  padding: 10px;
+  width: 80%;
+  margin-bottom: 15px;
+}
+.container .task-list {
+  list-style: none;
+  padding: 0;
+}
+.container .task-item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  background-color: #f9f9f9;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.container .task-item p {
+  margin: 0;
+  -webkit-box-flex: 1;
+      -ms-flex-positive: 1;
+          flex-grow: 1;
+  text-align: left;
+}
+.container .task-item button {
+  margin-left: 5px;
+}
+.container .task-item input[type=checkbox] {
+  margin-right: 10px;
+}

@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "QpHdwFvEsoU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Антон Шевчик\\Documents\\2 курс\\3 семестр\\Лабораторные ООП\\лабораторная 13\\ConsoleApp13\\ConsoleApp13\\ConsoleApp13.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Антон Шевчик\\.nuget\\packages\\soapformatter\\1.1.9\\soapformatter.1.1.9.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Произошла ошибка при получении данных уязвимости пакета: Не удалось загрузить индекс службы для источника https://api.nuget.org/v3/index.json."
+    }
+  ]
+}

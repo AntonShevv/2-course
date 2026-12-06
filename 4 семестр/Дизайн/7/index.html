@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Строеград</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <div class="header-top">
+        <div class="left">
+          <a href="#">Главная</a>
+          <div class="phone">+375 (33) 987-53-24</div>
+        </div>
+        <div class="right">
+          <button aria-label="Поиск" class="icon-search"></button>
+          <button aria-label="Пользователь" class="icon-user"></button>
+          <span class="cart-currency">0 BYN</span>
+          <button aria-label="Меню" class="burger-menu"></button>
+        </div>
+      </div>
+ <div class="header-center">
+  <div class="logo">
+    <span class="logo-icon">C</span>
+    <span class="logo-text">Строеград</span>
+  </div>
+  <div class="mobile-icons">
+    <button aria-label="Поиск" class="icon-search"></button>
+    <button aria-label="Пользователь" class="icon-user"></button>
+    <button aria-label="Меню" class="burger-menu"></button>
+  </div>
+</div>
+        <nav class="services-nav">
+          <ul>
+            <li><a href="#">Товары ▼</a></li>
+            <li><a href="#">Услуги ▼</a></li>
+            <li><a href="#">Отзывы</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-menu">
+    <button class="close-menu" aria-label="Закрыть меню">✕</button>
+    <ul>
+      <li><a href="#">Главная</a></li>
+      <li><a href="#">Товары</a></li>
+      <li><a href="#">Услуги</a></li>
+      <li><a href="#">Отзывы</a></li>
+      <li><a href="tel:+375339875324">+375 (33) 987-53-24</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="main-container">
+      <h1>Строеград</h1>
+      <div class="content-wrapper">
+        <div class="text-block">
+          <p>
+          Строеград – надежный партнер в сфере строительства. Мы предлагаем полный спектр услуг. Гарантируем высокое качество, соблюдение сроков и индивидуальный подход к каждому проекту.
+          </p>
+          <p>
+            Наши преимущества:
+            <br/>
+       •  Команда профессионалов: Штат опытных инженеров, архитекторов и строителей, обеспечивающих безупречное качество работ.<br />
+     •  Современные технологии: Использование передовых строительных материалов и технологий для повышения эффективности и долговечности проектов.<br />
+           •  Индивидуальный подход: Учет всех пожеланий заказчика и разработка оптимальных решений для каждого конкретного случая.<br/>
+           •  Полный цикл услуг: От разработки проектной документации до ввода объекта в эксплуатацию.
+           <br/>
+           •  Строгое соблюдение сроков: Гарантия сдачи объектов в установленные сроки.
+           <br/>
+           •  Контроль качества на каждом этапе: Тщательный контроль качества материалов и выполняемых работ.
+          </p>
+        </div>
+        <div class="image-block">
+          <img src="images/image 36.png" alt="Здание Строеград" class="main-image" />
+          <div class="thumbnails">
+            <img src="images/image 37.png" alt="Миниатюра 1" />
+            <img src="images/image 38.png" alt="Миниатюра 2" />
+            <img src="images/image 39.png" alt="Миниатюра 3" />
+            <img src="images/image 40.png" alt="Миниатюра 4" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-wrapper">
+      <div class="footer-container">
+        <div class="footer-columns">
+          <div class="footer-column company-info">
+            <h2>Компания</h2>
+            <ul>
+              <li><a href="#">О компании</a></li>
+              <li><a href="#">Реквизиты</a></li>
+              <li><a href="#">Контакты</a></li>
+            </ul>
+          </div>
+          <div class="footer-column services-info">
+            <h2>Услуги</h2>
+            <ul>
+              <li><a href="#">Мой аккаунт</a></li>
+              <li><a href="#">Каталог</a></li>
+              <li><a href="#">Рассрочка</a></li>
+            </ul>
+          </div>
+          <div class="footer-column logo-footer">
+            <div class="logo">
+              <span class="logo-icon">C</span>
+              <span class="logo-text">СТРОЕГРАД</span>
+            </div>
+          </div>
+          <div class="footer-column contacts-info">
+            <h2>Контакты</h2>
+            <address>
+              Телефон: +375 (33) 987-53-24<br />
+              Факс: +375 (33) 987-53-24<br />
+              Email: <a href="mailto:sample@gail.com">sample@gail.com</a>
+            </address>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <nav class="footer-nav">
+            <a href="#">Home</a>
+            <a href="#">Home</a>
+            <a href="#">Online Store</a>
+            <a href="#">Promotion</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Teamrs of use</a>
+            <a href="#">Sitemap</a>
+            <a href="#">Support</a>
+            <a href="#">Contacts</a>
+          </nav>
+          <p>©2025 - Строительная компания</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const burger = document.querySelector('.burger-menu');
+      const mobileMenu = document.querySelector('.mobile-menu');
+      const closeBtn = document.querySelector('.close-menu');
+
+      burger.addEventListener('click', () => {
+        mobileMenu.classList.add('show');
+      });
+
+      closeBtn.addEventListener('click', () => {
+        mobileMenu.classList.remove('show');
+      });
+
+      mobileMenu.addEventListener('click', (e) => {
+        if (e.target === mobileMenu) {
+          mobileMenu.classList.remove('show');
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

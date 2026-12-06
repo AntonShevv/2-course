@@ -1,0 +1,59 @@
+number func comp(number one,number two)
+{
+define string numds;
+define number result;
+result = one > two;
+ret result;
+};
+string func fun(string st)
+{
+ret st;
+};
+start
+{
+define number nume;
+nume = 101;
+define number nums;
+nume = 100111;
+define number n;
+n = 0232;
+define char ch1;
+ch1 = 'a';
+define char ch2;
+ch2 = 'd';
+define number res;
+res = comp(nume,nums);
+define string str1;
+str1 = 'ads';
+define string str2;
+str2 = 'asbsd';
+define string str3;
+str3 = 'asbs';
+define string str4;
+str4 = 'asbas';
+out ('sat');
+out ('02422525252552');
+define string resul;
+resul = fun(str1);
+when(nume < n)
+[
+str2 = 'bca';
+]
+when(nume > n)
+[
+str2 = 'cba';
+]
+when(nume & n)
+[
+str2 = 'bac';
+]
+when(nume | n)
+[
+str2 = 'cab';
+]
+when(nume ! n)
+[
+str2 = 'abc';
+]
+ret 01;
+};

@@ -1,0 +1,8 @@
+﻿{
+  "Celebrities": {
+    "PhotosRequestPath": "/Photos",
+    "PhotoPath": "C:\\Users\\Антон Шевчик\\Documents\\2 курс\\4 семестр\\ТПВИ\\ASPA8\\ASPA008_1\\Photos",
+    "ConnectionString": "Server=(localdb)\\MSSQLLocalDB;Database=Celebrities;Trusted_Connection=True;TrustServerCertificate=True;",
+    "ISO3166alpha2Path": "C:\\Users\\Антон Шевчик\\Documents\\2 курс\\4 семестр\\ТПВИ\\ASPA8\\ASPA008_1\\CountyCodes\\iso3166-1-alpha2-country-codes.json"
+  }
+}

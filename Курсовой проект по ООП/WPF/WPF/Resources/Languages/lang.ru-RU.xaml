@@ -1,0 +1,145 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                   xmlns:system="clr-namespace:System;assembly=mscorlib">
+
+
+    <system:String x:Key="Save">Сохранить</system:String>
+    <system:String x:Key="Cancel">Отмена</system:String>
+    <system:String x:Key="Submit">Отправить</system:String>
+    <system:String x:Key="Delete">Удалить</system:String>
+    <system:String x:Key="Edit">Редактировать</system:String>
+    <system:String x:Key="Add">Добавить</system:String>
+    <system:String x:Key="Close">Закрыть</system:String>
+    <system:String x:Key="Refresh">Обновить</system:String>
+    <system:String x:Key="Apply">Применить</system:String>
+    <system:String x:Key="Yes">Да</system:String>
+    <system:String x:Key="No">Нет</system:String>
+
+    <system:String x:Key="MainWindow_Title">Строительные услуги</system:String>
+    <system:String x:Key="MainWindow_AccountButton">Личный кабинет</system:String>
+    <system:String x:Key="MainWindow_LogoutButton">Выйти</system:String>
+    <system:String x:Key="MainWindow_LanguageChangeLabel">Язык:</system:String>
+    <system:String x:Key="MainWindow_EnglishLanguage">Английский</system:String>
+    <system:String x:Key="MainWindow_RussianLanguage">Русский</system:String>
+    <system:String x:Key="MainWindow_DarkThemeButton">Тёмная тема</system:String>
+    <system:String x:Key="MainWindow_GrayThemeButton">Серая тема</system:String>
+
+    <system:String x:Key="MainWindow_CatalogTab">Каталог</system:String>
+    <system:String x:Key="MainWindow_SearchPlaceholder">Поиск...</system:String>
+    <system:String x:Key="MainWindow_SelectedService">Выбранная услуга:</system:String>
+    <system:String x:Key="MainWindow_PhotoColumn">Фото</system:String>
+    <system:String x:Key="MainWindow_ServiceColumn">Услуга</system:String>
+    <system:String x:Key="MainWindow_DescriptionColumn">Описание</system:String>
+    <system:String x:Key="MainWindow_PriceColumn">Цена</system:String>
+    <system:String x:Key="MainWindow_AddressColumn">Адрес</system:String>
+    <system:String x:Key="MainWindow_RatingColumn">Рейтинг</system:String>
+    <system:String x:Key="MainWindow_AvailableColumn">Доступно</system:String>
+
+
+    <system:String x:Key="MainWindow_ReviewsTab">Отзывы</system:String>
+    <system:String x:Key="MainWindow_AddReviewButton">Добавить отзыв</system:String>
+    <system:String x:Key="MainWindow_UserColumn">Пользователь</system:String>
+    <system:String x:Key="MainWindow_CommentColumn">Комментарий</system:String>
+    <system:String x:Key="MainWindow_DateColumn">Дата</system:String>
+
+
+    <system:String x:Key="MainWindow_MyOrdersTab">Мои заказы</system:String>
+    <system:String x:Key="MainWindow_MyOrdersTitle">Мои заказы:</system:String>
+    <system:String x:Key="MainWindow_OrderIdColumn">ID заказа</system:String>
+    <system:String x:Key="MainWindow_StatusColumn">Статус</system:String>
+
+    <system:String x:Key="MainWindow_ChangeStatusTab">Изменение статуса</system:String>
+    <system:String x:Key="MainWindow_ProductsManagementTab">Управление услугами</system:String>
+    <system:String x:Key="MainWindow_ReviewsManagementTab">Управление отзывами</system:String>
+    <system:String x:Key="MainWindow_OrdersManagementTab">Управление заказами</system:String>
+    <system:String x:Key="MainWindow_ClientsManagementTab">Управление клиентами</system:String>
+    <system:String x:Key="MainWindow_OrderIdLabel">ID заказа:</system:String>
+    <system:String x:Key="MainWindow_NewStatusLabel">Новый статус:</system:String>
+    <system:String x:Key="MainWindow_IdColumn">ID</system:String>
+    <system:String x:Key="MainWindow_NameColumn">Название</system:String>
+    <system:String x:Key="MainWindow_ImagePathColumn">Путь к изображению</system:String>
+    <system:String x:Key="MainWindow_DeleteReviewButton">Удалить отзыв</system:String>
+    <system:String x:Key="MainWindow_DeleteClientButton">Удалить клиента</system:String>
+    <system:String x:Key="MainWindow_ChangeStatusButton">Изменить статус</system:String>
+
+
+    <system:String x:Key="ConsultationWindow_Title">Запрос консультации</system:String>
+    <system:String x:Key="ConsultationWindow_Header">ЗАКАЗ КОНСУЛЬТАЦИИ</system:String>
+    <system:String x:Key="ConsultationWindow_UserInfo">Ваши данные</system:String>
+    <system:String x:Key="ConsultationWindow_Name">Ваше имя*</system:String>
+    <system:String x:Key="ConsultationWindow_Email">Email*</system:String>
+    <system:String x:Key="ConsultationWindow_Question">Ваш вопрос</system:String>
+
+    <system:String x:Key="ConsultationWindow_NameLabel">Ваше имя:</system:String>
+    <system:String x:Key="ConsultationWindow_EmailLabel">Электронная почта:</system:String>
+    <system:String x:Key="ConsultationWindow_QuestionLabel">Ваш вопрос:</system:String>
+    <system:String x:Key="ConsultationWindow_RequiredFieldsNote">* Обязательные поля</system:String>
+
+
+    <system:String x:Key="DetailWindow_Title">Детали услуги</system:String>
+    <system:String x:Key="DetailWindow_Description">Описание:</system:String>
+    <system:String x:Key="DetailWindow_Address">Адрес:</system:String>
+    <system:String x:Key="DetailWindow_Rating">Рейтинг:</system:String>
+    <system:String x:Key="DetailWindow_Available">Доступно:</system:String>
+    <system:String x:Key="DetailWindow_Price">Цена:</system:String>
+    <system:String x:Key="DetailWindow_Duration">Длительность:</system:String>
+    <system:String x:Key="DetailWindow_OrderInfo">Информация о заказе</system:String>
+    <system:String x:Key="DetailWindow_ClientName">Имя клиента:</system:String>
+    <system:String x:Key="DetailWindow_ContactNumber">Контактный телефон:</system:String>
+    <system:String x:Key="DetailWindow_AdditionalNotes">Примечания:</system:String>
+    <system:String x:Key="DetailWindow_OrderButton">Заказать</system:String>
+
+    <system:String x:Key="LoginWindow_Title">Вход</system:String>
+    <system:String x:Key="LoginWindow_LoginLabel">Логин:</system:String>
+    <system:String x:Key="LoginWindow_PasswordLabel">Пароль:</system:String>
+    <system:String x:Key="LoginWindow_LoginButton">Войти</system:String>
+    <system:String x:Key="LoginWindow_RegisterButton">Регистрация</system:String>
+    <system:String x:Key="LoginWindow_LoginEmptyError">Введите логин</system:String>
+    <system:String x:Key="LoginWindow_PasswordEmptyError">Введите пароль</system:String>
+
+
+    <system:String x:Key="PersonalAccount_Title">Личный кабинет</system:String>
+    <system:String x:Key="PersonalAccount_UserInfo">Информация о пользователе</system:String>
+    <system:String x:Key="PersonalAccount_Username">Логин:</system:String>
+    <system:String x:Key="PersonalAccount_FullName">Имя:</system:String>
+    <system:String x:Key="PersonalAccount_Email">Email:</system:String>
+    <system:String x:Key="PersonalAccount_Phone">Телефон:</system:String>
+    <system:String x:Key="PersonalAccount_ChangePassword">Сменить пароль</system:String>
+
+    <system:String x:Key="ReviewWindow_Title">Оставить отзыв</system:String>
+    <system:String x:Key="ReviewWindow_Rating">Оценка:</system:String>
+    <system:String x:Key="ReviewWindow_Comment">Ваш комментарий:</system:String>
+
+
+    <system:String x:Key="ServiceEditWindow_Title">Редактирование услуги</system:String>
+    <system:String x:Key="ServiceEditWindow_Description">Описание:</system:String>
+    <system:String x:Key="ServiceEditWindow_Image">Изображение:</system:String>
+    <system:String x:Key="ServiceEditWindow_Price">Цена:</system:String>
+    <system:String x:Key="ServiceEditWindow_Rating">Рейтинг:</system:String>
+    <system:String x:Key="ServiceEditWindow_Available">Доступно:</system:String>
+
+
+    <system:String x:Key="MainWindow_FloorFilter">Тип этажности:</system:String>
+    <system:String x:Key="MainWindow_AllFloors">Все</system:String>
+    <system:String x:Key="MainWindow_SingleFloor">Одноэтажный</system:String>
+    <system:String x:Key="MainWindow_DoubleFloor">Двухэтажный</system:String>
+
+
+    <system:String x:Key="MainWindow_ConsultationButton">Консультация</system:String>
+
+    <system:String x:Key="MainWindow_UsernameColumn">Логин</system:String>
+    <system:String x:Key="MainWindow_PasswordColumn">Пароль</system:String>
+    <system:String x:Key="MainWindow_FullNameColumn">Имя</system:String>
+    <system:String x:Key="MainWindow_EmailColumn">Email</system:String>
+    <system:String x:Key="MainWindow_IsAdminColumn">Админ</system:String>
+    <system:String x:Key="MainWindow_ClientColumn">Клиент</system:String>
+    <system:String x:Key="MainWindow_PhoneColumn">Телефон</system:String>
+
+
+    <system:String x:Key="Button_Refresh">Обновить</system:String>
+    <system:String x:Key="Button_Apply">Применить</system:String>
+    <system:String x:Key="Button_ChangeStatus">Изменить статус</system:String>
+    <system:String x:Key="Button_MarkAsProcessed">Отметить обработанным</system:String>
+    <system:String x:Key="Button_UpdateList">Обновить список</system:String>
+    <system:String x:Key="Button_Order">Заказать</system:String>
+</ResourceDictionary>

@@ -1,0 +1,6 @@
+﻿{
+  "Celebrities": {
+    "PhotosFolder": "C:\\Users\\Антон Шевчик\\Documents\\2 курс\\4 семестр\\ТПВИ\\DAL_Celebrity\\Photo",
+    "ConnectionString": "Data source = DESKTOP-QO6K9KT\\MSSQLSERVER01; Initial Catalog = Celebrities;TrustServerCertificate=Yes;Integrated Security=True;"
+  }
+}

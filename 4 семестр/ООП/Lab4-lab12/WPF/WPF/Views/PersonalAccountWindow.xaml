@@ -1,0 +1,170 @@
+﻿<Window x:Class="WPF.PersonalAccountWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" 
+        xmlns:converters="clr-namespace:WPF.Converters"
+        Title="Личный кабинет" 
+        Width="600" Height="600"
+        MinWidth="500" MinHeight="500"
+        Icon="/Resources/Icon/home_house_3526.ico"
+        ResizeMode="CanResize"
+        WindowStartupLocation="CenterScreen">
+    <Window.Resources>
+        <converters:BoolToVisibilityConverter x:Key="BoolToVisibility"/>
+    </Window.Resources>
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,0,10">
+            <Button x:Name="ThemeButton" Content="{DynamicResource ThemeButtonText}" Width="80" Margin="0,0,10,0"
+                    Click="ThemeButton_Click" ToolTip="{DynamicResource ThemeTooltip}">
+                <Button.ContextMenu>
+                    <ContextMenu>
+                        <MenuItem Header="{DynamicResource LightTheme}" Tag="Light" Click="ThemeMenuItem_Click"/>
+                        <MenuItem Header="{DynamicResource DarkTheme}" Tag="Dark" Click="ThemeMenuItem_Click"/>
+                      
+                    </ContextMenu>
+                </Button.ContextMenu>
+            </Button>
+
+            <Button x:Name="LanguageButton" Content="{DynamicResource LanguageButtonText}" Width="100"
+                    Click="LanguageButton_Click" ToolTip="{DynamicResource LanguageTooltip}">
+                <Button.ContextMenu>
+                    <ContextMenu>
+                        <MenuItem Header="{DynamicResource RussianLanguage}" Tag="ru-RU" Click="LanguageMenuItem_Click"/>
+                        <MenuItem Header="{DynamicResource EnglishLanguage}" Tag="en-US" Click="LanguageMenuItem_Click"/>
+                    </ContextMenu>
+                </Button.ContextMenu>
+            </Button>
+        </StackPanel>
+
+        <TabControl Grid.Row="1">
+            <TabItem Header="{DynamicResource ProfileTab}">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Margin="10">
+                        <TextBlock Text="{DynamicResource PersonalDataHeader}" 
+                                   FontSize="18" FontWeight="Bold"
+                                   HorizontalAlignment="Center" Margin="0,0,0,15"/>
+
+                        <Grid Margin="0,0,0,10">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="{DynamicResource LoginLabel}" FontWeight="Bold" Margin="0,0,10,0"/>
+                            <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                                <TextBox x:Name="UsernameTextBox" 
+                                         Text="{Binding CurrentUser.Username, UpdateSourceTrigger=PropertyChanged}"
+                                         MaxLength="50" TextChanged="UsernameTextBox_TextChanged"
+                                         Width="200"/>
+                                <TextBlock Text="{DynamicResource CurrentLabel}" Margin="10,0,0,0" Foreground="Green"
+                                           Visibility="{Binding IsUsernameValid, Converter={StaticResource BoolToVisibility}}"/>
+                            </StackPanel>
+                        </Grid>
+                        <TextBlock x:Name="UsernameError" Foreground="Red" Margin="0,0,0,10"/>
+
+                        <Grid Margin="0,0,0,5">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="{DynamicResource NameLabel}" FontWeight="Bold" Margin="0,0,10,0"/>
+                            <TextBox x:Name="FullNameTextBox" Grid.Column="1" 
+                                     Text="{Binding CurrentUser.FullName, UpdateSourceTrigger=PropertyChanged}"
+                                     MaxLength="100" TextChanged="FullNameTextBox_TextChanged"/>
+                        </Grid>
+                        <TextBlock x:Name="FullNameError" Foreground="Red" Margin="0,0,0,10"/>
+
+                        <Grid Margin="0,0,0,5">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="{DynamicResource EmailLabel}" FontWeight="Bold" Margin="0,0,10,0"/>
+                            <TextBox x:Name="EmailTextBox" Grid.Column="1" 
+                                     Text="{Binding CurrentUser.Email, UpdateSourceTrigger=PropertyChanged}"
+                                     MaxLength="100" TextChanged="EmailTextBox_TextChanged"/>
+                        </Grid>
+                        <TextBlock x:Name="EmailError" Foreground="Red" Margin="0,0,0,15"/>
+
+                        <GroupBox Header="{DynamicResource PasswordChangeHeader}">
+                            <StackPanel>
+                                <TextBlock Text="{DynamicResource NewPasswordLabel}" Margin="0,0,0,5"/>
+                                <PasswordBox x:Name="NewPasswordBox" 
+                                             PasswordChanged="PasswordBox_PasswordChanged"/>
+
+                                <TextBlock x:Name="PasswordError" Foreground="Red" Margin="0,0,0,10"/>
+
+                                <TextBlock Text="{DynamicResource ConfirmPasswordLabel}" Margin="0,0,0,5"/>
+                                <PasswordBox x:Name="ConfirmPasswordBox" 
+                                             PasswordChanged="ConfirmPasswordBox_PasswordChanged"/>
+
+                                <TextBlock x:Name="ConfirmPasswordError" Foreground="Red"/>
+                            </StackPanel>
+                        </GroupBox>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+
+            <TabItem Header="{DynamicResource ConsultationsTab}">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Text="{DynamicResource YourConsultationsHeader}" 
+                               FontSize="18" FontWeight="Bold"
+                               HorizontalAlignment="Center" Margin="0,0,0,15"
+                               Grid.Row="0"/>
+
+                    <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                        <ItemsControl ItemsSource="{Binding UserConsultations}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border BorderBrush="#DDD" BorderThickness="1" CornerRadius="5"
+                                            Padding="10" Margin="0,0,0,10" Background="White">
+                                        <StackPanel>
+                                            <TextBlock Text="{Binding RequestDate, StringFormat={DynamicResource RequestDateLabel}}"
+                                                       FontWeight="SemiBold"/>
+
+                                            <TextBlock Text="{DynamicResource YourQuestionLabel}" Margin="0,5,0,0"
+                                                       FontWeight="SemiBold"/>
+                                            <TextBlock Text="{Binding Notes}" TextWrapping="Wrap"
+                                                       Margin="0,0,0,5"/>
+
+                                            <StackPanel Visibility="{Binding IsProcessed, Converter={StaticResource BoolToVisibility}}">
+                                                <TextBlock Text="{DynamicResource AdminResponseLabel}" 
+                                                           FontWeight="SemiBold"/>
+                                                <Border BorderBrush="#DDD" BorderThickness="1" CornerRadius="3"
+                                                        Padding="5" Background="#F5F5F5">
+                                                    <TextBlock Text="{Binding AdminResponse}" 
+                                                               TextWrapping="Wrap"
+                                                               Foreground="DarkGreen"/>
+                                                </Border>
+                                            </StackPanel>
+
+                                            <StackPanel Visibility="{Binding IsProcessed, Converter={StaticResource BoolToVisibility}, ConverterParameter=inverse}"
+                                                        Margin="0,5,0,0">
+                                            </StackPanel>
+                                        </StackPanel>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+                </Grid>
+            </TabItem>
+        </TabControl>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,15,0,0">
+            <Button Content="{DynamicResource SaveButtonText}" Width="100" Margin="0,0,10,0"
+                    Click="SaveButton_Click" IsEnabled="{Binding CanSave}"/>
+            <Button Content="{DynamicResource CloseButtonText}" Width="100" Click="CloseButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

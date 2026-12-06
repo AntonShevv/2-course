@@ -1,0 +1,11 @@
+#pragma once   
+#include <iostream>
+#include <ctime>
+#include <locale>
+#include <tchar.h>
+#include <cstdlib>
+#include <cmath>
+#include <memory.h>
+#include <iostream>
+#include <algorithm>
+#include "LSH.h"

@@ -1,0 +1,55 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="pointer.cur" />
+    <None Remove="Resources\Cursors\pointer.cur" />
+    <None Remove="Resources\Icon\home_house_3526.ico" />
+    <None Remove="Resources\Map\map.html" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Remove="Resources\Languages\lang.en-US.xaml" />
+    <Page Remove="Resources\Languages\lang.ru-RU.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Resources\Map\map.html">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="EntityFramework" Version="6.5.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.5" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Abstractions" Version="9.0.5" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Analyzers" Version="9.0.5" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.5">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="9.0.5" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.5" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3240.44" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\Cursors\pointer.cur" />
+    <Resource Include="Resources\Icon\home_house_3526.ico" />
+    <Resource Include="Resources\Languages\lang.en-US.xaml" />
+    <Resource Include="Resources\Languages\lang.ru-RU.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Resources\Diagrams\" />
+  </ItemGroup>
+
+</Project>

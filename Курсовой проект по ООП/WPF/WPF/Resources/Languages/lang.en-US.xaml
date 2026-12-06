@@ -1,0 +1,129 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                   xmlns:system="clr-namespace:System;assembly=mscorlib">
+
+    <system:String x:Key="Save">Save</system:String>
+    <system:String x:Key="Cancel">Cancel</system:String>
+    <system:String x:Key="Delete">Delete</system:String>
+    <system:String x:Key="Edit">Edit</system:String>
+    <system:String x:Key="Add">Add</system:String>
+    <system:String x:Key="Close">Close</system:String>
+    <system:String x:Key="Refresh">Refresh</system:String>
+    <system:String x:Key="Apply">Apply</system:String>
+    <system:String x:Key="Yes">Yes</system:String>
+    <system:String x:Key="No">No</system:String>
+
+    <system:String x:Key="MainWindow_Title">Construction Services</system:String>
+    <system:String x:Key="MainWindow_AccountButton">My Account</system:String>
+    <system:String x:Key="MainWindow_LogoutButton">Logout</system:String>
+    <system:String x:Key="MainWindow_LanguageChangeLabel">Language:</system:String>
+    <system:String x:Key="MainWindow_EnglishLanguage">English</system:String>
+    <system:String x:Key="MainWindow_RussianLanguage">Russian</system:String>
+    <system:String x:Key="MainWindow_DarkThemeButton">Dark Theme</system:String>
+    <system:String x:Key="MainWindow_GrayThemeButton">Gray Theme</system:String>
+
+    <system:String x:Key="MainWindow_CatalogTab">Catalog</system:String>
+    <system:String x:Key="MainWindow_SearchPlaceholder">Search...</system:String>
+    <system:String x:Key="MainWindow_SelectedService">Selected Service:</system:String>
+    <system:String x:Key="MainWindow_PhotoColumn">Photo</system:String>
+    <system:String x:Key="MainWindow_ServiceColumn">Service</system:String>
+    <system:String x:Key="MainWindow_DescriptionColumn">Description</system:String>
+    <system:String x:Key="MainWindow_PriceColumn">Price</system:String>
+    <system:String x:Key="MainWindow_AddressColumn">Address</system:String>
+    <system:String x:Key="MainWindow_RatingColumn">Rating</system:String>
+    <system:String x:Key="MainWindow_AvailableColumn">Available</system:String>
+
+    <system:String x:Key="MainWindow_ReviewsTab">Reviews</system:String>
+    <system:String x:Key="MainWindow_AddReviewButton">Add Review</system:String>
+    <system:String x:Key="MainWindow_UserColumn">User</system:String>
+    <system:String x:Key="MainWindow_CommentColumn">Comment</system:String>
+    <system:String x:Key="MainWindow_DateColumn">Date</system:String>
+
+    <system:String x:Key="MainWindow_MyOrdersTab">My Orders</system:String>
+    <system:String x:Key="MainWindow_MyOrdersTitle">My Orders:</system:String>
+    <system:String x:Key="MainWindow_OrderIdColumn">Order ID</system:String>
+    <system:String x:Key="MainWindow_StatusColumn">Status</system:String>
+
+    <system:String x:Key="MainWindow_ChangeStatusTab">Change Status</system:String>
+    <system:String x:Key="MainWindow_ProductsManagementTab">Products</system:String>
+    <system:String x:Key="MainWindow_ReviewsManagementTab">Reviews</system:String>
+    <system:String x:Key="MainWindow_OrdersManagementTab">Orders</system:String>
+    <system:String x:Key="MainWindow_ClientsManagementTab">Clients</system:String>
+    <system:String x:Key="MainWindow_OrderIdLabel">Order ID:</system:String>
+    <system:String x:Key="MainWindow_NewStatusLabel">New Status:</system:String>
+    <system:String x:Key="MainWindow_IdColumn">ID</system:String>
+    <system:String x:Key="MainWindow_NameColumn">Name</system:String>
+    <system:String x:Key="MainWindow_ImagePathColumn">Image Path</system:String>
+    <system:String x:Key="MainWindow_DeleteReviewButton">Delete Review</system:String>
+    <system:String x:Key="MainWindow_DeleteClientButton">Delete Client</system:String>
+    <system:String x:Key="MainWindow_ChangeStatusButton">Change Status</system:String>
+
+    <system:String x:Key="ConsultationWindow_Title">Request Consultation</system:String>
+    <system:String x:Key="ConsultationWindow_Header">REQUEST CONSULTATION</system:String>
+    <system:String x:Key="ConsultationWindow_UserInfo">Your Information</system:String>
+    <system:String x:Key="ConsultationWindow_Name">Your Name*</system:String>
+    <system:String x:Key="ConsultationWindow_Email">Email*</system:String>
+    <system:String x:Key="ConsultationWindow_Question">Your Question</system:String>
+
+    <system:String x:Key="DetailWindow_Title">Service Details</system:String>
+    <system:String x:Key="DetailWindow_Description">Description:</system:String>
+    <system:String x:Key="DetailWindow_Address">Address:</system:String>
+    <system:String x:Key="DetailWindow_Rating">Rating:</system:String>
+    <system:String x:Key="DetailWindow_Available">Available:</system:String>
+    <system:String x:Key="DetailWindow_Price">Price:</system:String>
+    <system:String x:Key="DetailWindow_Duration">Duration:</system:String>
+    <system:String x:Key="DetailWindow_OrderInfo">Order Information</system:String>
+    <system:String x:Key="DetailWindow_ClientName">Client Name:</system:String>
+    <system:String x:Key="DetailWindow_ContactNumber">Contact Number:</system:String>
+    <system:String x:Key="DetailWindow_AdditionalNotes">Notes:</system:String>
+    <system:String x:Key="DetailWindow_OrderButton">Order</system:String>
+
+    <system:String x:Key="LoginWindow_Title">Login</system:String>
+    <system:String x:Key="LoginWindow_LoginLabel">Username:</system:String>
+    <system:String x:Key="LoginWindow_PasswordLabel">Password:</system:String>
+    <system:String x:Key="LoginWindow_LoginButton">Login</system:String>
+    <system:String x:Key="LoginWindow_RegisterButton">Register</system:String>
+    <system:String x:Key="LoginWindow_LoginEmptyError">Enter username</system:String>
+    <system:String x:Key="LoginWindow_PasswordEmptyError">Enter password</system:String>
+
+    <system:String x:Key="PersonalAccount_Title">My Account</system:String>
+    <system:String x:Key="PersonalAccount_UserInfo">User Information</system:String>
+    <system:String x:Key="PersonalAccount_Username">Username:</system:String>
+    <system:String x:Key="PersonalAccount_FullName">Full Name:</system:String>
+    <system:String x:Key="PersonalAccount_Email">Email:</system:String>
+    <system:String x:Key="PersonalAccount_Phone">Phone:</system:String>
+    <system:String x:Key="PersonalAccount_ChangePassword">Change Password</system:String>
+
+    <system:String x:Key="ReviewWindow_Title">Leave Review</system:String>
+    <system:String x:Key="ReviewWindow_Rating">Rating:</system:String>
+    <system:String x:Key="ReviewWindow_Comment">Your Comment:</system:String>
+    
+    <system:String x:Key="ServiceEditWindow_Title">Edit Service</system:String>
+    <system:String x:Key="ServiceEditWindow_Description">Description:</system:String>
+    <system:String x:Key="ServiceEditWindow_Image">Image:</system:String>
+    <system:String x:Key="ServiceEditWindow_Price">Price:</system:String>
+    <system:String x:Key="ServiceEditWindow_Rating">Rating:</system:String>
+    <system:String x:Key="ServiceEditWindow_Available">Available:</system:String>
+
+    <system:String x:Key="MainWindow_FloorFilter">Floor Type:</system:String>
+    <system:String x:Key="MainWindow_AllFloors">All</system:String>
+    <system:String x:Key="MainWindow_SingleFloor">Single-story</system:String>
+    <system:String x:Key="MainWindow_DoubleFloor">Two-story</system:String>
+
+    <system:String x:Key="MainWindow_ConsultationButton">Consultation</system:String>
+
+    <system:String x:Key="MainWindow_UsernameColumn">Username</system:String>
+    <system:String x:Key="MainWindow_PasswordColumn">Password</system:String>
+    <system:String x:Key="MainWindow_FullNameColumn">Full Name</system:String>
+    <system:String x:Key="MainWindow_EmailColumn">Email</system:String>
+    <system:String x:Key="MainWindow_IsAdminColumn">Is Admin</system:String>
+    <system:String x:Key="MainWindow_ClientColumn">Client</system:String>
+    <system:String x:Key="MainWindow_PhoneColumn">Phone</system:String>
+
+    <system:String x:Key="Button_Refresh">Refresh</system:String>
+    <system:String x:Key="Button_Apply">Apply</system:String>
+    <system:String x:Key="Button_ChangeStatus">Change Status</system:String>
+    <system:String x:Key="Button_MarkAsProcessed">Mark as Processed</system:String>
+    <system:String x:Key="Button_UpdateList">Update List</system:String>
+    <system:String x:Key="Button_Order">Order</system:String>
+</ResourceDictionary>

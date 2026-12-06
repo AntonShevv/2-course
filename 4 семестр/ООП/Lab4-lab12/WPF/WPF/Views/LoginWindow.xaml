@@ -1,0 +1,42 @@
+﻿<Window x:Class="WPF.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{DynamicResource LoginWindow_Title}" 
+        Width="350" Height="330"
+        MinWidth="300" MinHeight="300"
+        Icon="/Resources/Icon/home_house_3526.ico"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="{DynamicResource LoginWindow_LoginLabel}" FontWeight="Bold"/>
+        <TextBox x:Name="LoginBox" Grid.Row="1" Margin="0,5" Height="25" 
+                 TextChanged="LoginBox_TextChanged"/>
+        <TextBlock x:Name="LoginError" Grid.Row="2" Foreground="Red" FontSize="12"/>
+
+        <TextBlock Text="{DynamicResource LoginWindow_PasswordLabel}" Grid.Row="3" 
+                   Margin="0,10,0,0" FontWeight="Bold"/>
+        <PasswordBox x:Name="PasswordBox" Grid.Row="4" Margin="0,5" Height="25" 
+                     PasswordChanged="PasswordBox_PasswordChanged"/>
+        <TextBlock x:Name="PasswordError" Grid.Row="5" Foreground="Red" FontSize="12"/>
+
+        <StackPanel Grid.Row="6" Orientation="Horizontal" 
+                    HorizontalAlignment="Center" Margin="0,20,0,0">
+            <Button Content="{DynamicResource LoginWindow_LoginButton}" 
+                    Width="120" Margin="0,0,10,0" 
+                    Click="LoginButton_Click" FontWeight="Bold"/>
+            <Button Content="{DynamicResource LoginWindow_RegisterButton}" 
+                    Width="120" Click="Register_Click" FontWeight="Bold"/>
+        </StackPanel>
+    </Grid>
+</Window>

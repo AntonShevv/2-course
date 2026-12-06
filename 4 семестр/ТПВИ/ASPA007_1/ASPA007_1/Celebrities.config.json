@@ -1,0 +1,7 @@
+﻿{
+  "Celebrities": {
+    "PhotosRequestPath": "/Photos",
+    "PhotoPath": "C:\\Users\\Антон Шевчик\\Documents\\2 курс\\4 семестр\\ТПВИ\\ASPA007_1\\ASPA007_1\\images",
+    "ConnectionString": "Server=(localdb)\\MSSQLLocalDB;Database=Celebrities;Trusted_Connection=True;TrustServerCertificate=True;"
+  }
+}

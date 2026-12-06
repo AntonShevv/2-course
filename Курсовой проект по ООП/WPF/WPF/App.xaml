@@ -1,0 +1,23 @@
+﻿<Application x:Class="WPF.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:WPF"
+             xmlns:converters="clr-namespace:WPF.Converters"
+             Startup="Application_Startup">
+    <Application.Resources>
+        
+        <ResourceDictionary>
+            <BooleanToVisibilityConverter x:Key="BoolToVisibility"/>
+            <converters:BoolToTextConverter x:Key="BoolToTextConverter"/>
+            <converters:InverseBooleanConverter x:Key="InverseBooleanConverter"/>
+            <converters:NullToVisibilityConverter x:Key="NullToVisibility"/>
+            <converters:NullToBoolConverter x:Key="NullToBool"/>
+            
+            <converters:BoolToTextConverter x:Key="BoolToText"/>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/Resources/Languages/lang.ru-RU.xaml"/>
+                <ResourceDictionary Source="/Styles/Styles.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

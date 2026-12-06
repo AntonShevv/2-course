@@ -1,0 +1,40 @@
+				Таблица идентификаторов
+Тип			|Имя				Тип данных		Впервые в тл		Значение
+Функция			|lexcompare			|NUM			|-1
+Функция			|getcurrentdate			|STR			|-1
+Функция			|sum			|NUM			|2
+Параметр		|one_sum			|NUM			|5
+Параметр		|two_sum			|NUM			|8
+Переменная		|result_sum			|NUM			|13
+Функция			|compare			|NUM			|28
+Параметр		|one_compare			|NUM			|31
+Параметр		|two_compare			|NUM			|34
+Переменная		|result_compare			|NUM			|39
+Переменная		|ch1_start			|CHAR			|56
+Литерал			|L1				|CHAR			|60			|`t`
+Переменная		|num1_start			|NUM			|69
+Литерал			|L2				|NUM			|73			|-1500819755
+Переменная		|num2_start			|NUM			|77
+Литерал			|L3				|NUM			|83			|12
+Литерал			|L4				|NUM			|85			|12
+Переменная		|result_start			|NUM			|95
+Переменная		|num3_start			|NUM			|110
+Литерал			|L5				|NUM			|114			|-20
+Переменная		|result2_start			|NUM			|118
+Литерал			|L6				|NUM			|123			|2
+Литерал			|L7				|NUM			|140			|5
+Литерал			|L8				|NUM			|142			|10
+Переменная		|str1_start			|STR			|152
+Литерал			|L9				|STR			|156			|'str1'
+Переменная		|str2_start			|STR			|160
+Переменная		|str3_start			|STR			|168
+Переменная		|compar_start			|NUM			|183
+Переменная		|strf_start			|STR			|196
+Литерал			|L10				|STR			|218			|'num1 greatorequal than num2'
+Литерал			|L11				|STR			|231			|'num1 lowerorequal than num2'
+Литерал			|L12				|NUM			|237			|-1
+Литерал			|L13				|NUM			|239			|-1
+Литерал			|L14				|STR			|244			|'n1 equal nb1'
+Литерал			|L15				|NUM			|250			|3
+Литерал			|L16				|NUM			|252			|-11
+Литерал			|L17				|STR			|257			|'b11 notequal n11'

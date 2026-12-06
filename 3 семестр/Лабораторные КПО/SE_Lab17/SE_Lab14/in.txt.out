@@ -1,0 +1,2 @@
+define number func Compare(number one,number two)|{|define number result=one > two;|ret result;|}|define number func Compare(number one,|			number two)|{|define number result=one > two;|ret result;|}|start|{|define number num1=5;|define number num2=10;|define number num3=5;|define symbol s1='q';|define symbol s2='t';|define number result=Compare(num1,num2);|if(result > num3)|{|out 'equal';|}|else if(result < num3)|{|out 'not equal';|}|else if(result==num3)|{|out '';|}|else|{|out '';|}|out 2;|out 't';|}|
+Ошибка 123: Нераспознанная лексема, строка 1,позиция 21

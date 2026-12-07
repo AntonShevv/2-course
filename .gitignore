@@ -14,3 +14,6 @@ Release/
 x64/
 # Node.js
 node_modules/
+
+# Резервные копии вложенных репозиториев
+.git_backup/

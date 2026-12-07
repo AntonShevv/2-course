@@ -12,3 +12,5 @@ ipch/
 Debug/
 Release/
 x64/
+# Node.js
+node_modules/
